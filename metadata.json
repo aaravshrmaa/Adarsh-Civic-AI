@@ -1,0 +1,6 @@
+{
+  "name": "Adarsh",
+  "description": "Regression-first AI civic infrastructure reporting platform for India with photo defect analysis, Google Maps pinning, verified national helplines, and a CBSE Class 11 AI Capstone & Viva Lab.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
